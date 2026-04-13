@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Film Indonesia 2026</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ✅ Bootstrap Icons (INI YANG KURANG) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+            --purple: #7c3aed;
+            --blue: #6b9dee;
+            --pink: #f472b6;
+            --black: #0f172a;
+            --white: #ffffff;
+            --bg: #f1f5f9;
+        }
+
+        body {
+            background: var(--bg);
+            font-family: 'Segoe UI', sans-serif;
+            padding: 20px;
+            color: var(--black);
+        }
+
+        /* ===== JUDUL ===== */
+        h1 {
+            text-align: center;
+            font-weight: bold;
+            background: linear-gradient(90deg, var(--purple), var(--pink), var(--blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* ===== LIST FILM ===== */
+        ol {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        ol li {
+            margin: 10px 0;
+        }
+
+        ol li a {
+            color: var(--black);
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        ol li a:hover {
+            color: var(--purple);
+            padding-left: 5px;
+        }
+
+        /* ===== SECTION ===== */
+        h3 {
+            margin-top: 40px;
+            border-left: 5px solid var(--purple);
+            padding-left: 10px;
+        }
+
+        /* ===== FILM ===== */
+        .film-section h4 {
+            color: var(--black);
+            margin-top: 25px;
+        }
+
+        /* GAMBAR */
+        img {
+            width: 300px;
+            border-radius: 15px;
+            margin: 10px 0;
+            transition: 0.4s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        img:hover {
+            transform: scale(1.08) rotate(1deg);
+        }
+
+        /* NILAI RATING */
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .rating .stars {
+            color: gold;
+            font-size: 20px;
+        }
+
+        .rating .score {
+            font-weight: 600;
+            color: #555;
+        }
+
+        /* ===== PENUTUP ===== */
+        .closing {
+            margin-top: 40px;
+            padding: 15px;
+            background: linear-gradient(90deg, var(--purple), var(--blue), var(--pink));
+            color: white;
+            border-radius: 10px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--black);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 50px;
+        }
+
+        /* ===== BUTTON TOP ===== */
+        #topBtn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            display: none;
+            background: linear-gradient(135deg, var(--purple), var(--pink));
+            color: white;
+            border: none;
+            padding: 12px 15px;
+            border-radius: 50%;
+            font-size: 18px;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            transition: 0.3s;
+        }
+
+        #topBtn:hover {
+            transform: scale(1.15);
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <!-- JUDUL -->
+    <h1>🎬 Film Indonesia Terbaru 2026</h1>
+    <p>Setiap film menawarkan pengalaman yang berbeda, mulai dari ketegangan yang mencekam, sentuhan humor yang segar,
+        hingga kisah yang dekat dengan realita kehidupan sehari-hari. Dengan latar dan konflik yang unik, film-film ini
+        tidak hanya menghibur, tetapi juga menyampaikan pesan yang relevan bagi penonton.</p>
+    <h3 class="text-left">Rekomendasi 10 film bioskop yang rilis tahun ini:</h3>
+
+    <!-- LIST FILM -->
+    <ol>
+        <li><a href="#film1">Ghost in the Cell</a></li>
+        <li><a href="#film2">Tunggu Aku Sukses Nanti</a></li>
+        <li><a href="#film3">Na Willa</a></li>
+        <li><a href="#film4">Danur: The Last Chapter</a></li>
+        <li><a href="#film5">Para Perasuk</a></li>
+        <li><a href="#film6">Laut Bercerita</a></li>
+        <li><a href="#film7">Semua Akan Baik-Baik Saja</a></li>
+        <li><a href="#film8">Ayah, Ini Arahnya Ke Mana, Ya?</a></li>
+        <li><a href="#film9">AIN</a></li>
+        <li><a href="#film10">Kupilih Jalur Langit</a></li>
+
+
+    </ol>
+
+    <!-- ULASAN -->
+    <div class="film-section">
+
+        <h4 id="film1">1. Ghost In The Cell</h4>
+        <img src="https://blog.amikom.ac.id/wp-content/uploads/2025/12/Sinopsis-Film-Ghost-in-The-Cell-Lengkap-Dengan-Jadwal-Tayang-Pemain-dan-Trailernya.jpg"
+            alt="film1jpg">
+        <p>
+            Film <b>Ghost in the Cell</b>, karya terbaru Joko Anwar, adalah film horor-komedi thriller yang
+            berlatar di penjara, menampilkan perpaduan mencekam antara teror sadis, humor gelap, dan kritik sosial tajam
+            mengenai korupsi serta sistem pemerintahan Indonesia. Film ini dijadwalkan segera tayang di bioskop pada
+            tanggal <b>16 April 2026</b>.
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+            </span>
+            <span class="score">4.5 / 5</span>
+        </div>
+
+        <h4 id="film2">2. Tunggu Aku Sukses Nanti</h4>
+        <img src="https://upload.wikimedia.org/wikipedia/id/1/12/Tunggu_Aku_Sukses_Nanti_film_poster.jpg?_=20260326013652"
+            alt="film2jpg">
+        <p>Film <b>Tunggu Aku Sukses Nanti</b> (2026) disutradarai Naya Anindita adalah drama komedi keluarga yang
+            sangat relatable tentang perjuangan pemuda 28 tahun, Arga (Ardit Erwandha), melawan tekanan hidup,
+            ekspektasi keluarga saat Lebaran, dan status <i>sandwich generation</i>. Film ini tayang di bioskop pada
+            tanggal <b>26 Maret 2026</b>.
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+            </span>
+            <span class="score">4.5 / 5</span>
+        </div>
+
+        <h4 id="film3">3. Na Willa</h4>
+        <img src="https://i.ytimg.com/vi/8hsk47vd1qw/oardefault.jpg?sqp=-oaymwEYCJUDENAFSFqQAgHyq4qpAwcIARUAAIhC&rs=AOn4CLDjG7pm5b7RdPJ8MRi0hvo1CgnhLg&usqp=CCk"
+            alt="film3jpg">
+        <p>Film <b>Na Willa</b>, garapan sutradara Ryan Adriandhy, adalah adaptasi novel populer karya Reda Gaudiamo
+            yang sukses menampilkan kejujuran dan kepolosan anak usia 6 tahun. Berlatar Surabaya tahun 1960-an, film ini
+            memotret kehidupan sehari-hari dengan visual pastel yang indah dan cerita yang menyentuh, sangat cocok
+            ditonton keluarga. Film ini dijadwalkan segera tayang di bioskop pada tanggal <b>18 April 2026</b>.
+
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+            </span>
+            <span class="score">4.5 / 5</span>
+        </div>
+
+        <h4 id="film4">4. Danur: The Last Chapter</h4>
+        <img src="" alt="film4jpg">
+        <p>Film <b>Danur: The Last Chapter</b> menutup kisah Risa (Prilly Latuconsina) dan teman hantunya dengan visual
+            yang megah, sinematografi apik, dan atmosfer mencekam, bahkan tersedia dalam format IMAX. Meskipun teknisnya
+            unggul, film ini dinilai memiliki naskah yang kurang maksimal, alur cerita lambat, dan repetisi jump scare
+            yang terasa usang. Film ini dijadwalkan segera tayang di bioskop pada tanggal <b>18 April 2026</b>.
+
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+                <i class="bi bi-star"></i>
+            </span>
+            <span class="score">3.5 / 5</span>
+        </div>
+
+        <h4 id="film5">5. Para Perasuk</h4>
+        <img src="https://scontent.fsub8-1.fna.fbcdn.net/v/t39.30808-6/598791374_1303307661842472_538231476480140932_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&ccb=1-7&_nc_sid=7b2446&_nc_ohc=i42JQBa_W6QQ7kNvwHH73W2&_nc_oc=AdrHisbst12vbUBrYdVBdVa4hk-9cRxr4DKjh4JgJ-i96Y_AKrIIudvDuyj40gadkyc&_nc_zt=23&_nc_ht=scontent.fsub8-1.fna&_nc_gid=Qe5Ol0hhZcy3oTAA4gq3rQ&_nc_ss=7a389&oh=00_Af3b4MRLnfbVbfdmiE99TTg2yLAuQsM4AySyCS4BfMKuUA&oe=69E2E96F"
+            alt="film5jpg">
+        <p>Film <b>Para Perasuk</b> garapan sutradara Wregas Bhanuteja mendapat pujian luas sebagai salah satu film
+            Indonesia terbaik tahun ini, ditandai dengan <i>standing ovation</i> saat <i>World Premiere</i> di Sundance
+            Film Festival. Film ini menonjolkan visual yang memukau, eksperimental, namun juga sedikit mengganggu
+            (<i>disturbing</i>). Film ini dijadwalkan segera tayang di bioskop pada tanggal <b>23 April 2026</b>.
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+            </span>
+            <span class="score">4.5 / 5</span>
+        </div>
+
+        <h4 id="film6">6. Laut Bercerita</h4>
+        <img src="https://scontent.fsub8-2.fna.fbcdn.net/v/t39.30808-6/622243306_1210511891214884_7254664942742516823_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=101&ccb=1-7&_nc_sid=dd6889&_nc_ohc=uWlVbN8GSg4Q7kNvwG6HYWA&_nc_oc=AdrdWtBtfDbT-QWmjGaRhQRw1gvl2IcneiEzLHGsO2JdR7mbuNiLqGhqLpUuzX2Wbc8&_nc_zt=23&_nc_ht=scontent.fsub8-2.fna&_nc_gid=nDuKwjkmxf2zXqpuq6njjg&_nc_ss=7a389&oh=00_Af3tMI_v_KcR6ESmV7iypQ1UNuVYzgJB2q5cKI76pQa1Gw&oe=69E2F9EF"
+            alt="film6.jpg">
+        <p>Film <b>Laut Bercerita</b> (adaptasi novel karya Leila S. Chudori) adalah karya krusial yang
+            memvisualisasikan kelamnya penculikan aktivis 1998, berfokus pada perjuangan mahasiswa melawan rezim Orde
+            Baru dan luka
+            keluarga yang ditinggalkan. Film ini dinilai emosional, menyayat hati, dan penting untuk menolak lupa pada
+            sejarah. Film panjang Laut Bercerita dijadwalkan tayang di bioskop seluruh Indonesia pada tahun 2026.
+            Meskipun teaser perdana sudah dirilis pada 24 Februari 2026 dan jajaran pemeran diumumkan, tanggal pasti
+            (hari/bulan) <b>belum diumumkan secara resmi</b> oleh Pal8 Pictures.
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+            </span>
+            <span class="score">4.5 / 5</span>
+        </div>
+
+        <h4 id="film7">7. Semua Akan Baik-Baik Saja</h4>
+        <img src="https://m.media-amazon.com/images/M/MV5BMGNjODE1MGMtNjkxMC00ZjA1LWEzNjQtNzBjMjU5YTM4ZTI5XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg"
+            alt="film7.jpg">
+        <p>Film <b>Semua Akan Baik-Baik Saja</b> adalah drama keluarga emosional garapan sutradara Baim Wong. Film ini
+            menyoroti perjuangan Ibu Wida (Christine Hakim) dalam menghadapi beban ekonomi dan konflik keluarga demi
+            masa depan anak-anaknya. Diprediksi emosional, film ini didukung jajaran pemain papan atas seperti Reza
+            Rahadian dan Raihan Hanun. Selain itu, film ini juga menghadirkan aktor <i>down syndrome</i> asli bernama
+            Alim,yang beradu akting dengan aktor senior seperti Reza Rahadian dan berperan sebagai salah satu karakter
+            utama,
+            membawa peran tersebut dalam film bergenre drama yang diangkat dari kisah nyata. Film ini dijadwalkan segera
+            tayang di bioskop pada tanggal <b>13 Mei 2026</b>.
+
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+            </span>
+            <span class="score">4.5 / 5</span>
+        </div>
+
+        <h4 id="film8">8. Ayah, Ini Arahnya Ke Mana, Ya?</h4>
+        <img src="https://scontent.fsub8-1.fna.fbcdn.net/v/t39.30808-6/636760490_1360906346082603_8724473127753316014_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=111&ccb=1-7&_nc_sid=7b2446&_nc_ohc=dvLk9rDlZ2UQ7kNvwGJONXm&_nc_oc=Adob6RYCbXz4AheUyqH8yFu-il1vPfK1W3pnzkOBFg8XQo4jniT2ghWd1RqstlhV5f4&_nc_zt=23&_nc_ht=scontent.fsub8-1.fna&_nc_gid=T0lHWXBEiJO9BX7BA1CbZA&_nc_ss=7a389&oh=00_Af1UJRiJvsBUyZ6L03DHZckghjmtNmJgcLEwEIDMIr23OA&oe=69E3064E"
+            alt="film8.jpg">
+        <p>Film <b>Ayah, Ini Arahnya Ke Mana, Ya?</b> adalah drama keluarga yang menyoroti konflik emosional seorang
+            anak perempuan yang tumbuh dengan sosok ayah yang absen secara emosional. Film ini mengisahkan perjuangan
+            menemukan makna kebersamaan dan jati diri di tengah luka keluarga yang dipendam. Film ini tayang di bioskop
+            pada tanggal <b>9 April 2026</b>.
+
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+            </span>
+            <span class="score">4.5 / 5</span>
+        </div>
+
+        <h4 id="film9">9. AIN</h4>
+        <img src="https://scontent.fsub8-1.fna.fbcdn.net/v/t51.82787-15/661077880_18573345493049007_4028698608884850235_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=13d280&_nc_ohc=16r-DI9pRF8Q7kNvwFNDEVu&_nc_oc=AdrmuDxvFIBZQ62y-wjSlenACeUmv2ptyNhXei1gPchiiYiIWRKj4E-SPhbaTl2rOjw&_nc_zt=23&_nc_ht=scontent.fsub8-1.fna&_nc_gid=YedC-HQE_fmhQz_JeHkU0A&_nc_ss=7a389&oh=00_Af3Ur1G7FWIprqLDEUl4PS16m1I0qaANVgVAokDgO0WbHQ&oe=69E2D338"
+            alt="film9.jpg">
+        <p>Film <b>AIN</b> adalah film horor Indonesia produksi MVP Pictures yang dijadwalkan tayang di bioskop pada
+            <b>7 Mei 2026</b>. Film ini disutradarai oleh Archie Hekagery dan berfokus pada tema penyakit 'ain <i>(gangguan
+            akibat pandangan iri atau kekaguman berlebihan)</i> yang dikemas dalam genre body horror.
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+            </span>
+            <span class="score">4.5 / 5</span>
+        </div>
+
+        <h4 id="film10">10. Kupilih Jalur Langit</h4>
+        <img src="https://cinemaylo.id/wp-content/uploads/2026/03/IMG_20260314_003546-768x1365.jpg" alt="film10.jpg">
+        <p>Film <b>Kupilih Jalur Langit</b> adalah drama romantis religi produksi MD Pictures & Manara Films, diadaptasi dari
+            kisah nyata viral karya @Elizasifaa. Disutradarai Archie Hekagery, film ini menyoroti konflik pernikahan
+            <i>taaruf</i> Amira (Zee Asadel) dan Ustadz Furqon (Emir Mahira) yang penuh konflik batin dan bayang-bayang masa
+            lalu. Film ini dijadwalkan segera tayang di bioskop pada tanggal <b>23 April 2026</b>.
+        </p>
+        <div class="rating">
+            <span class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+            </span>
+            <span class="score">4.5 / 5</span>
+        </div>
+
+        <!-- PENUTUP -->
+        <div class="closing">
+            Itulah beberapa film Indonesia terbaru tahun 2026 yang bisa kamu tonton.
+            Semoga daftar ini membantu kamu menemukan film favorit!
+        </div>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2026 Blog Film Indonesia </p>
+        </footer>
+
+        <!-- Tombol ke atas -->
+        <button id="topBtn" onclick="topFunction()">⬆️</button>
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- JS -->
+        <script>
+            let btn = document.getElementById("topBtn");
+
+            window.onscroll = function () {
+                if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                    btn.style.display = "block";
+                } else {
+                    btn.style.display = "none";
+                }
+            };
+
+            function topFunction() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        </script>
+
+</body>
+
+</html>
